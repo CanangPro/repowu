@@ -1,0 +1,767 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Wujud Unggul | Distributor Resmi Mesin Digital Printing Epson & Roland</title>
+  <meta name="description" content="Wujud Unggul adalah Distributor Resmi Mesin Digital Printing yang mendukung segala kebutuhan usaha Digital Printing & Advertising.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  
+  <style>
+    /* Base reveal styles */
+    .reveal { 
+      opacity: 0; 
+      transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1); 
+      will-change: transform, opacity;
+    }
+    .reveal-left { transform: translateX(-100px); }
+    .reveal-right { transform: translateX(100px); }
+    .reveal-up { transform: translateY(60px); }
+    .reveal-visible { opacity: 1 !important; transform: translate(0, 0) !important; }
+
+    /* Smooth scroll for anchor links */
+    html { scroll-behavior: smooth; }
+
+    /* Animated Liquid Background Blobs */
+    .liquid-blob-1 {
+      position: fixed;
+      top: -20%;
+      left: -10%;
+      width: 60vw;
+      height: 60vw;
+      background: radial-gradient(circle, rgba(238,76,26,0.15) 0%, rgba(238,76,26,0) 70%);
+      filter: blur(80px);
+      animation: float-blob-1 25s ease-in-out infinite alternate;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .liquid-blob-2 {
+      position: fixed;
+      bottom: -20%;
+      right: -10%;
+      width: 70vw;
+      height: 70vw;
+      background: radial-gradient(circle, rgba(30,64,175,0.12) 0%, rgba(30,64,175,0) 70%);
+      filter: blur(100px);
+      animation: float-blob-2 30s ease-in-out infinite alternate;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .liquid-blob-3 {
+      position: fixed;
+      top: 30%;
+      right: 15%;
+      width: 40vw;
+      height: 40vw;
+      background: radial-gradient(circle, rgba(168,85,247,0.1) 0%, rgba(168,85,247,0) 70%);
+      filter: blur(80px);
+      animation: float-blob-3 20s ease-in-out infinite alternate;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    @keyframes float-blob-1 {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(10vw, 15vh) scale(1.2); }
+    }
+    @keyframes float-blob-2 {
+      0% { transform: translate(0, 0) scale(1.1); }
+      100% { transform: translate(-15vw, -10vh) scale(0.9); }
+    }
+    @keyframes float-blob-3 {
+      0% { transform: translate(0, 0) scale(0.9); }
+      100% { transform: translate(5vw, -5vh) scale(1.1); }
+    }
+
+    /* Glossy Refraction overlay for glassmorphism */
+    .glassmorphism {
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(30px) saturate(190%);
+      -webkit-backdrop-filter: blur(30px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      box-shadow: 
+        0 8px 32px 0 rgba(31, 38, 135, 0.04),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 0.3);
+    }
+
+    .dark-glassmorphism {
+      background: rgba(15, 17, 23, 0.7);
+      backdrop-filter: blur(30px) saturate(190%);
+      -webkit-backdrop-filter: blur(30px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 
+        0 8px 32px 0 rgba(0, 0, 0, 0.37),
+        inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
+    }
+  </style>
+  <style type="text/tailwindcss">
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    @layer utilities {
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      important: '#app-root',
+      theme: {
+        extend: {
+          colors: {
+            'bg-light': '#f4f5f6',
+            'brand-orange': '#f43c00',
+            'brand-blue': '#1e40af',
+            'text-dark': '#1d1d1f',
+            'text-muted': '#86868b',
+            'text-light': '#f5f5f7',
+            'bg-dark': '#000000',
+          },
+          fontFamily: {
+            sans: ['Inter Tight', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          spacing: {
+            'section-y': '160px',
+            'section-y-md': '100px',
+          },
+          animation: {
+            'marquee': 'marquee 20s linear infinite',
+            'marquee-slow': 'marquee 30s linear infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0%)' },
+              '100%': { transform: 'translateX(-50%)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body id="app-root" class="bg-bg-light">
+
+  <!-- Liquid Background -->
+  <div class="liquid-blob-1"></div>
+  <div class="liquid-blob-2"></div>
+  <div class="liquid-blob-3"></div>
+
+  <!-- Master Wrapper -->
+  <div class="font-sans text-text-dark min-h-screen flex flex-col w-full relative">
+
+    <!-- Header (Apple frosted glass) -->
+    <header class="fixed top-0 left-0 right-0 z-[100] py-6 px-8 md:px-16 lg:px-24 transition-all duration-300" id="main-header">
+      <div class="max-w-[1440px] mx-auto flex items-center justify-between glassmorphism rounded-full px-6 py-3">
+        <a href="/" class="font-display font-bold text-2xl tracking-tighter">Wujud<span class="text-brand-orange">Unggul.</span></a>
+        
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#kategori" class="font-medium hover:text-brand-orange transition-colors">Solusi Cetak</a>
+          <a href="#mengapa-kami" class="font-medium hover:text-brand-orange transition-colors">Mengapa Kami</a>
+          <a href="#testimoni" class="font-medium hover:text-brand-orange transition-colors">Testimoni</a>
+          <a href="#faq" class="font-medium hover:text-brand-orange transition-colors">FAQ</a>
+        </nav>
+
+        <a href="https://wa.me/6282143123173" target="_blank" class="hidden md:flex items-center gap-2 border border-text-dark/20 rounded-full px-6 py-3 font-medium hover:bg-text-dark hover:text-white transition-all duration-300 backdrop-blur-md">
+          Konsultasi Gratis
+        </a>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="flex-grow overflow-x-hidden pt-24">
+      
+      <!-- Hero Section -->
+      <section class="w-full max-w-[1440px] mx-auto px-8 md:px-16 lg:px-24 relative mb-24">
+        <div class="flex flex-col relative">
+          
+          <!-- Hero Panel 1 -->
+          <div class="lg:sticky lg:top-24 z-[1] min-h-[60vh] flex flex-col justify-center py-12 lg:py-24">
+            <div class="flex flex-col lg:flex-row justify-between items-end gap-12 glassmorphism rounded-[3rem] p-8 md:p-12 shadow-sm">
+              
+              <!-- Left Column -->
+              <div class="flex flex-col gap-8 lg:w-1/2" data-reveal="left">
+                <a href="https://wa.me/6282143123173" target="_blank" class="group flex items-center gap-3 w-fit">
+                  <div class="uppercase font-semibold text-brand-orange tracking-tight">Hubungi Product Specialist</div>
+                  <div class="w-4 h-4 text-brand-orange transform group-hover:translate-x-1 transition-transform">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                  </div>
+                </a>
+                <p class="text-xl md:text-2xl leading-relaxed text-text-dark/80 max-w-lg">
+                  Tumbuh dan berkembang bersama Wujud Unggul. Dukungan terbaik untuk bisnis digital printing, garment, textile, label, dan photo printing.
+                </p>
+              </div>
+
+              <!-- Right Column -->
+              <div class="lg:w-1/2 flex justify-end" data-reveal="right">
+                <h1 class="font-display font-bold text-5xl md:text-[80px] lg:text-[100px] leading-[0.9] tracking-[-0.05em] uppercase text-right">
+                  Grow With<br>Us<span class="text-brand-orange">.</span>
+                </h1>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Panel 2 -->
+          <div class="lg:sticky lg:top-24 z-[2] pt-12 pb-[10vh] lg:pb-[20vh]">
+            <div class="flex flex-col gap-8">
+              <div class="flex flex-wrap justify-between items-center px-6" data-reveal="up">
+                <h3 class="text-brand-orange uppercase font-semibold text-lg md:text-xl tracking-tight">Authorized Partner</h3>
+                <h3 class="text-brand-orange uppercase font-semibold text-lg md:text-xl tracking-tight">Epson & Roland</h3>
+                <h3 class="text-brand-orange uppercase font-semibold text-lg md:text-xl tracking-tight">Jaminan Layanan WUSS.</h3>
+              </div>
+
+              <div class="relative w-full h-[500px] md:h-[700px] lg:h-[800px] rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white/50" data-reveal="up">
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1440&amp;h=900&amp;fit=crop" alt="Digital Printing Colors" class="w-full h-full object-cover object-center">
+                
+                <!-- Floating Glass Card -->
+                <div class="absolute bottom-8 lg:bottom-16 right-8 lg:right-16 glassmorphism p-6 lg:p-8 rounded-2xl max-w-sm shadow-xl">
+                  <div class="w-8 h-8 mb-6 text-brand-orange">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                  </div>
+                  <p class="text-lg mb-8 leading-snug">Menghadirkan printer dan mesin pendukung terbaik serta layanan teknisi ahli profesional.</p>
+                  <div class="flex items-center gap-3">
+                    <span class="text-brand-orange font-bold tracking-tight text-sm">Uptime Jaminan 99.9%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Logo Ticker Section -->
+      <section class="w-full overflow-hidden py-16 md:py-24 relative z-30 bg-transparent" data-reveal="up">
+        <div class="flex whitespace-nowrap" style="width: 200%;">
+          <div class="flex items-center animate-marquee">
+            <div class="flex items-center">
+              <h2 class="font-display font-bold text-6xl md:text-8xl lg:text-[110px] tracking-tighter uppercase text-text-dark/80">Digital Printing</h2>
+              <div class="w-8 h-8 md:w-12 md:h-12 bg-brand-orange rounded-full mx-8 md:mx-16 shadow-[0_0_15px_rgba(244,60,0,0.5)]"></div>
+            </div>
+            <div class="flex items-center">
+              <h2 class="font-display font-bold text-6xl md:text-8xl lg:text-[110px] tracking-tighter uppercase text-text-dark/80">Garment & Textile</h2>
+              <div class="w-8 h-8 md:w-12 md:h-12 bg-brand-orange rounded-full mx-8 md:mx-16 shadow-[0_0_15px_rgba(244,60,0,0.5)]"></div>
+            </div>
+            <div class="flex items-center">
+              <h2 class="font-display font-bold text-6xl md:text-8xl lg:text-[110px] tracking-tighter uppercase text-text-dark/80">Label & Packaging</h2>
+              <div class="w-8 h-8 md:w-12 md:h-12 bg-brand-orange rounded-full mx-8 md:mx-16 shadow-[0_0_15px_rgba(244,60,0,0.5)]"></div>
+            </div>
+          </div>
+          <div class="flex items-center animate-marquee">
+            <div class="flex items-center">
+              <h2 class="font-display font-bold text-6xl md:text-8xl lg:text-[110px] tracking-tighter uppercase text-text-dark/80">Digital Printing</h2>
+              <div class="w-8 h-8 md:w-12 md:h-12 bg-brand-orange rounded-full mx-8 md:mx-16 shadow-[0_0_15px_rgba(244,60,0,0.5)]"></div>
+            </div>
+            <div class="flex items-center">
+              <h2 class="font-display font-bold text-6xl md:text-8xl lg:text-[110px] tracking-tighter uppercase text-text-dark/80">Garment & Textile</h2>
+              <div class="w-8 h-8 md:w-12 md:h-12 bg-brand-orange rounded-full mx-8 md:mx-16 shadow-[0_0_15px_rgba(244,60,0,0.5)]"></div>
+            </div>
+            <div class="flex items-center">
+              <h2 class="font-display font-bold text-6xl md:text-8xl lg:text-[110px] tracking-tighter uppercase text-text-dark/80">Label & Packaging</h2>
+              <div class="w-8 h-8 md:w-12 md:h-12 bg-brand-orange rounded-full mx-8 md:mx-16 shadow-[0_0_15px_rgba(244,60,0,0.5)]"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="w-full max-w-[1440px] mx-auto py-24 px-8 md:px-16 lg:px-24 relative z-30">
+        <div class="flex flex-col lg:flex-row gap-16 justify-between items-end glassmorphism rounded-[3rem] p-8 md:p-12">
+          
+          <!-- Left Column -->
+          <div class="lg:w-2/3 flex flex-col gap-12 lg:gap-32" data-reveal="left">
+            <div class="flex items-center gap-3">
+              <div class="w-2.5 h-2.5 bg-brand-orange rounded-full"></div>
+              <span class="uppercase tracking-tight font-medium text-sm">Filosofi Kemitraan</span>
+            </div>
+            <h2 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl tracking-[-0.04em] leading-[1.1]">
+              Kami tidak sekadar menjual mesin. <span class="text-text-muted">Wujud Unggul hadir sebagai mitra diskusi yang solutif demi kesuksesan jangka panjang bisnis Anda.</span>
+            </h2>
+          </div>
+
+          <!-- Right Column -->
+          <div class="lg:w-[320px] flex flex-col gap-8 shrink-0" data-reveal="right">
+            <div class="relative w-full h-[220px] rounded-2xl overflow-hidden shadow-lg group cursor-pointer border-2 border-white/40">
+              <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&amp;fit=crop&amp;w=600&amp;q=40" alt="Consultation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            </div>
+            <p class="text-lg leading-relaxed text-text-dark/80">
+              Tim Product Specialist kami siap menjadi konsultan bisnis, membantu mencocokkan teknologi mesin dengan target pasar Anda.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Client Logos Section -->
+      <section class="w-full border-t border-text-dark/10 overflow-hidden py-16 mt-16 relative z-30" data-reveal="up">
+        <div class="flex whitespace-nowrap" style="width: 200%;">
+          <div class="flex items-center gap-12 md:gap-24 animate-marquee-slow opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Epson Indonesia</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Roland DG</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Ritrama Fedrigoni</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Duratac Media</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Epson Indonesia</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Roland DG</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+            <h3 class="font-display font-bold text-3xl uppercase text-text-dark/80">Ritrama Fedrigoni</h3>
+            <div class="w-px h-12 bg-brand-orange/40"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Liquid Dark Glass Block: Benefits/Services & FAQ -->
+      <div class="bg-black/85 text-text-light rounded-t-[3rem] w-full relative z-[40] pt-24 pb-32">
+        
+        <!-- Benefits / Why Partner With Us -->
+        <section id="mengapa-kami" class="w-full max-w-[1440px] mx-auto px-8 md:px-16 lg:px-24 pb-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-8">
+            
+            <!-- Sticky Left Side -->
+            <div class="lg:col-span-5">
+              <div class="lg:sticky lg:top-32 flex flex-col gap-8 pr-0 lg:pr-12" data-reveal="left">
+                <div class="flex items-center gap-3">
+                  <div class="w-2.5 h-2.5 bg-brand-orange rounded-full animate-pulse"></div>
+                  <span class="uppercase tracking-tight font-medium text-sm text-white/80">Mengapa Wujud Unggul</span>
+                </div>
+                <h2 class="font-display font-bold text-5xl md:text-6xl tracking-[-0.04em] leading-[1.1]">
+                  Dukungan bisnis <span class="text-white/30">tanpa batas.</span>
+                </h2>
+                <p class="text-white/60 text-lg leading-relaxed">
+                  Kami mengintegrasikan produk original, teknisi andal purna jual, dan konsultasi tak terbatas demi kelancaran operasional bisnis percetakan Anda.
+                </p>
+              </div>
+            </div>
+
+            <!-- Scrolling Right Side (Apple Dark Glass Cards) -->
+            <div class="lg:col-span-7 flex flex-col relative gap-6" data-reveal="right">
+              
+              <!-- Card 1 -->
+              <div class="lg:sticky lg:top-[120px] z-[1] pb-6">
+                <div class="dark-glassmorphism rounded-[2.5rem] p-8 md:p-12 flex flex-col gap-8 shadow-2xl transition-all duration-500">
+                  <div class="flex flex-col gap-6">
+                    <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-brand-orange shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)]">
+                      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    </div>
+                    <h3 class="font-display font-semibold text-3xl">Distributor Resmi &amp; Bergaransi</h3>
+                  </div>
+                  <p class="text-white/70 text-lg leading-relaxed">
+                    Sebagai partner resmi Epson & Roland, produk dan mesin kami 100% bergaransi resmi pabrik lengkap dengan jaminan stok spare part original.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="lg:sticky lg:top-[150px] z-[2] pb-6">
+                <div class="dark-glassmorphism rounded-[2.5rem] p-8 md:p-12 flex flex-col gap-8 shadow-2xl transition-all duration-500">
+                  <div class="flex flex-col gap-6">
+                    <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-brand-orange shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)]">
+                      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3 class="font-display font-semibold text-3xl">Teknisi Cekatan (WUSS)</h3>
+                  </div>
+                  <p class="text-white/70 text-lg leading-relaxed">
+                    Layanan technical support andal untuk instalasi awal, training operator intensif seminggu, hingga reparasi cepat agar bisnis terus berjalan.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="lg:sticky lg:top-[180px] z-[3] pb-4">
+                <div class="dark-glassmorphism rounded-[2.5rem] p-8 md:p-12 flex flex-col gap-8 shadow-2xl transition-all duration-500">
+                  <div class="flex flex-col gap-6">
+                    <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center text-brand-orange shadow-[inset_0_1px_1px_rgba(255,255,255,0.2)]">
+                      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3 class="font-display font-semibold text-3xl">Konsultasi Specialist Gratis</h3>
+                  </div>
+                  <p class="text-white/70 text-lg leading-relaxed">
+                    Bebas berdiskusi dengan Product Specialist kami untuk konsultasi spesifikasi teknis dan analisis finansial/kebutuhan bisnis Anda.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="w-full max-w-[1440px] mx-auto py-24 px-8 md:px-16 lg:px-24 border-t border-white/10">
+          <div class="flex flex-col lg:flex-row justify-between gap-16">
+            
+            <!-- FAQ Left -->
+            <div class="lg:w-5/12 flex flex-col gap-8" data-reveal="left">
+              <h2 class="font-display font-bold text-5xl md:text-6xl tracking-[-0.04em]">
+                Pertanyaan yang sering <span class="text-white/30">diajukan.</span>
+              </h2>
+              <p class="text-white/60 text-lg max-w-sm">
+                Temukan jawaban seputar mesin, garansi, training operator, dan layanan teknis purna jual Wujud Unggul.
+              </p>
+            </div>
+
+            <!-- FAQ Right Accordions -->
+            <div class="lg:w-7/12 flex flex-col gap-4" data-reveal="right">
+              
+              <!-- Accordion 1 -->
+              <div class="dark-glassmorphism rounded-2xl overflow-hidden transition-all duration-300" data-accordion="">
+                <button class="w-full flex justify-between items-center p-6 md:p-8 text-left" data-accordion-btn="">
+                  <span class="font-display text-xl md:text-2xl font-medium text-white">Apakah semua produk memiliki garansi resmi?</span>
+                  <div class="w-6 h-6 relative shrink-0">
+                    <div class="absolute inset-0 m-auto w-full h-[2px] bg-white transition-transform duration-300" data-accordion-icon-h=""></div>
+                    <div class="absolute inset-0 m-auto w-[2px] h-full bg-white transition-transform duration-300" data-accordion-icon-v=""></div>
+                  </div>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-500 px-6 md:px-8" data-accordion-content="">
+                  <p class="text-white/60 pb-8 text-lg">
+                    Ya, sebagai Authorized Partner resmi Epson dan Roland, semua printer dan peralatan yang kami distribusikan dilengkapi dengan garansi resmi dan didukung penuh spare part asli pabrikan.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Accordion 2 -->
+              <div class="dark-glassmorphism rounded-2xl overflow-hidden transition-all duration-300" data-accordion="">
+                <button class="w-full flex justify-between items-center p-6 md:p-8 text-left" data-accordion-btn="">
+                  <span class="font-display text-xl md:text-2xl font-medium text-white">Bagaimana dukungan teknis dari Wujud Unggul?</span>
+                  <div class="w-6 h-6 relative shrink-0">
+                    <div class="absolute inset-0 m-auto w-full h-[2px] bg-white transition-transform duration-300" data-accordion-icon-h=""></div>
+                    <div class="absolute inset-0 m-auto w-[2px] h-full bg-white transition-transform duration-300" data-accordion-icon-v=""></div>
+                  </div>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-500 px-6 md:px-8" data-accordion-content="">
+                  <p class="text-white/60 pb-8 text-lg">
+                    Kami menghadirkan layanan WUSS (Wujud Unggul Service Support). Kami memiliki teknisi andal bersertifikat yang siap membantu instalasi, reparasi cepat, serta pelatihan intensif operator Anda.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Accordion 3 -->
+              <div class="dark-glassmorphism rounded-2xl overflow-hidden transition-all duration-300" data-accordion="">
+                <button class="w-full flex justify-between items-center p-6 md:p-8 text-left" data-accordion-btn="">
+                  <span class="font-display text-xl md:text-2xl font-medium text-white">Bagaimana saya bisa berkonsultasi mengenai spesifikasi mesin?</span>
+                  <div class="w-6 h-6 relative shrink-0">
+                    <div class="absolute inset-0 m-auto w-full h-[2px] bg-white transition-transform duration-300" data-accordion-icon-h=""></div>
+                    <div class="absolute inset-0 m-auto w-[2px] h-full bg-white transition-transform duration-300" data-accordion-icon-v=""></div>
+                  </div>
+                </button>
+                <div class="max-h-0 overflow-hidden transition-all duration-500 px-6 md:px-8" data-accordion-content="">
+                  <p class="text-white/60 pb-8 text-lg">
+                    Sangat mudah. Anda hanya perlu menekan tombol "Konsultasi Gratis" atau menghubungi tim Customer Care kami melalui WhatsApp di 0821-4312-3173 untuk berdiskusi langsung dengan Product Specialist kami secara gratis.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Liquid Light Glass Block: Product Rows & Testimonials -->
+      <div class="bg-transparent w-full relative z-[50] pt-32 pb-24">
+        
+        <!-- Product Rows Section -->
+        <section id="kategori" class="w-full max-w-[1440px] mx-auto px-8 md:px-16 lg:px-24 glassmorphism rounded-[3rem] p-8 md:p-12 mb-16">
+          <div class="flex flex-col lg:flex-row justify-between gap-16 mb-16">
+            <div class="lg:w-1/2 flex flex-col gap-6">
+              <div class="flex items-center gap-3">
+                <div class="w-2.5 h-2.5 bg-brand-orange rounded-full"></div>
+                <span class="uppercase tracking-tight font-medium text-sm">Solusi Komprehensif</span>
+              </div>
+              <h2 class="font-display font-bold text-5xl md:text-6xl tracking-[-0.04em] leading-[1.1]">
+                Kategori Produk &amp; <span class="text-text-muted">Solusi Bisnis.</span>
+              </h2>
+            </div>
+            <div class="lg:w-1/2 flex items-end">
+              <p class="text-text-dark/70 text-lg leading-relaxed max-w-md">
+                Temukan lini printer industrial, mesin tekstil digital, printer label, hingga consumables terlengkap untuk menyokong usaha Anda.
+              </p>
+            </div>
+          </div>
+
+          <!-- Product Rows Listing -->
+          <div class="flex flex-col border-t border-text-dark/10">
+            <!-- Row 1 -->
+            <div class="group relative flex flex-col md:flex-row justify-between items-start md:items-center gap-8 py-8 border-b border-text-dark/10 hover:bg-white/60 px-6 transition-colors duration-300 cursor-pointer">
+              <div class="flex flex-col gap-3 md:w-5/12">
+                <h3 class="font-display font-medium text-2xl md:text-3xl group-hover:text-brand-orange transition-colors">
+                  Signage &amp; Creative Printing
+                </h3>
+              </div>
+              <div class="flex flex-wrap gap-2 md:w-4/12">
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">Indoor &amp; Outdoor</span>
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">Eco Solvent / UV</span>
+              </div>
+              <div class="w-full md:w-[180px] aspect-[4/3] rounded-2xl overflow-hidden shrink-0 hidden lg:block pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 absolute right-24 top-1/2 -translate-y-1/2 shadow-xl border-4 border-white">
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&amp;fit=crop&amp;w=300&amp;q=80" class="w-full h-full object-cover" alt="Signage">
+              </div>
+              <div class="md:w-2/12 text-right">
+                <a href="https://wa.me/6282143123173" target="_blank" class="text-brand-orange uppercase font-bold text-sm tracking-tight flex items-center justify-end gap-2 group-hover:translate-x-1 transition-transform">
+                  Konsultasi <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="group relative flex flex-col md:flex-row justify-between items-start md:items-center gap-8 py-8 border-b border-text-dark/10 hover:bg-white/60 px-6 transition-colors duration-300 cursor-pointer">
+              <div class="flex flex-col gap-3 md:w-5/12">
+                <h3 class="font-display font-medium text-2xl md:text-3xl group-hover:text-brand-orange transition-colors">
+                  Garment &amp; Textile Printing
+                </h3>
+              </div>
+              <div class="flex flex-wrap gap-2 md:w-4/12">
+                <span class="border border-brand-orange/40 text-brand-orange rounded-full px-4 py-1.5 text-xs font-bold bg-brand-orange/5">Sublimasi</span>
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">DTG &amp; DTF</span>
+              </div>
+              <div class="w-full md:w-[180px] aspect-[4/3] rounded-2xl overflow-hidden shrink-0 hidden lg:block pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 absolute right-24 top-1/2 -translate-y-1/2 shadow-xl border-4 border-white">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&amp;fit=crop&amp;w=300&amp;q=80" class="w-full h-full object-cover" alt="Textile">
+              </div>
+              <div class="md:w-2/12 text-right">
+                <a href="https://wa.me/6282143123173" target="_blank" class="text-brand-orange uppercase font-bold text-sm tracking-tight flex items-center justify-end gap-2 group-hover:translate-x-1 transition-transform">
+                  Konsultasi <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="group relative flex flex-col md:flex-row justify-between items-start md:items-center gap-8 py-8 border-b border-text-dark/10 hover:bg-white/60 px-6 transition-colors duration-300 cursor-pointer">
+              <div class="flex flex-col gap-3 md:w-5/12">
+                <h3 class="font-display font-medium text-2xl md:text-3xl group-hover:text-brand-orange transition-colors">
+                  Digital Label &amp; Packaging
+                </h3>
+              </div>
+              <div class="flex flex-wrap gap-2 md:w-4/12">
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">Label Produk</span>
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">Box &amp; Flexible</span>
+              </div>
+              <div class="w-full md:w-[180px] aspect-[4/3] rounded-2xl overflow-hidden shrink-0 hidden lg:block pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 absolute right-24 top-1/2 -translate-y-1/2 shadow-xl border-4 border-white">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&amp;fit=crop&amp;w=300&amp;q=80" class="w-full h-full object-cover" alt="Label">
+              </div>
+              <div class="md:w-2/12 text-right">
+                <a href="https://wa.me/6282143123173" target="_blank" class="text-brand-orange uppercase font-bold text-sm tracking-tight flex items-center justify-end gap-2 group-hover:translate-x-1 transition-transform">
+                  Konsultasi <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="group relative flex flex-col md:flex-row justify-between items-start md:items-center gap-8 py-8 border-b border-text-dark/10 hover:bg-white/60 px-6 transition-colors duration-300 cursor-pointer">
+              <div class="flex flex-col gap-3 md:w-5/12">
+                <h3 class="font-display font-medium text-2xl md:text-3xl group-hover:text-brand-orange transition-colors">
+                  Consumables (Media &amp; Tinta)
+                </h3>
+              </div>
+              <div class="flex flex-wrap gap-2 md:w-4/12">
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">Bahan Banner &amp; Stiker</span>
+                <span class="border border-text-dark/20 rounded-full px-4 py-1.5 text-xs font-semibold">Tinta Original</span>
+              </div>
+              <div class="w-full md:w-[180px] aspect-[4/3] rounded-2xl overflow-hidden shrink-0 hidden lg:block pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 absolute right-24 top-1/2 -translate-y-1/2 shadow-xl border-4 border-white">
+                <img src="https://images.unsplash.com/photo-1543051932-6ef9fecfbc80?auto=format&amp;fit=crop&amp;w=300&amp;q=80" class="w-full h-full object-cover" alt="Consumables">
+              </div>
+              <div class="md:w-2/12 text-right">
+                <a href="https://wa.me/6282143123173" target="_blank" class="text-brand-orange uppercase font-bold text-sm tracking-tight flex items-center justify-end gap-2 group-hover:translate-x-1 transition-transform">
+                  Konsultasi <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimoni" class="w-full max-w-[1440px] mx-auto px-8 md:px-16 lg:px-24">
+          <div class="flex flex-col items-center justify-center text-center gap-16 glassmorphism rounded-[3rem] p-8 md:p-12" data-reveal="up">
+            <div class="flex items-center gap-3">
+              <div class="w-2.5 h-2.5 bg-brand-orange rounded-full"></div>
+              <span class="uppercase tracking-tight font-medium text-sm">Testimoni WUMates</span>
+            </div>
+
+            <!-- Stacking quotes -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full text-left">
+              <div class="bg-white/40 rounded-[2.5rem] p-8 md:p-12 border border-white/50 shadow-sm">
+                <h3 class="font-display font-medium text-xl md:text-2xl leading-relaxed mb-8">
+                  "Saya bukannya membagus-bagusin, tapi Wujud Unggul memang selalu memberikan solusi ketika ada masalah teknis gitu. Teknisi mereka cepat merespons."
+                </h3>
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-full bg-brand-orange/10 text-brand-orange font-extrabold flex items-center justify-center">DS</div>
+                  <div>
+                    <h5 class="font-bold text-lg">Didik Sulianto</h5>
+                    <p class="text-xs text-text-dark/60">Adilah Bordir &amp; Printing</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-white/40 rounded-[2.5rem] p-8 md:p-12 border border-white/50 shadow-sm">
+                <h3 class="font-display font-medium text-xl md:text-2xl leading-relaxed mb-8">
+                  "Alhamdulillah, kami merasa puas banget memilih Wujud Unggul, karena pelayanannya dan juga teknisinya yang sempat men-training operator kami selama seminggu."
+                </h3>
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-full bg-brand-orange/10 text-brand-orange font-extrabold flex items-center justify-center">DC</div>
+                  <div>
+                    <h5 class="font-bold text-lg">Desy Chusna</h5>
+                    <p class="text-xs text-text-dark/60">Kerudung Baik Surabaya</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Liquid Dark Glass Block: Final CTA & Footer -->
+      <div class="bg-black/90 text-text-light rounded-t-[3rem] w-full relative z-[60] pt-32 pb-8">
+        
+        <!-- CTA -->
+        <section class="w-full max-w-[1440px] mx-auto px-8 md:px-16 lg:px-24 pb-32 pt-16 flex justify-center text-center">
+          <div class="max-w-4xl" data-reveal="up">
+            <h2 class="font-display font-bold text-5xl md:text-7xl tracking-[-0.04em] leading-[1.1]">
+              Kembangkan Bisnis Digital Printing Anda Sekarang. <span class="text-white/30">Hubungi kami di bawah.</span>
+            </h2>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="w-full max-w-[1440px] mx-auto px-8 md:px-16 lg:px-24">
+          <div class="bg-brand-orange/80 rounded-[2rem] p-8 md:p-12 lg:p-16 flex flex-col gap-16 border border-white/10 backdrop-blur-md">
+            
+            <div class="flex flex-col lg:flex-row justify-between gap-16">
+              
+              <!-- Left CTA -->
+              <div class="flex flex-col justify-between gap-8 lg:w-1/3">
+                <span class="font-medium text-xl">© Wujud Unggul 2026</span>
+                <a href="https://wa.me/6282143123173" target="_blank" class="group flex items-center justify-between px-6 py-4 rounded-full border border-text-dark text-text-dark hover:bg-text-dark hover:text-white transition-colors duration-300 w-fit backdrop-blur-md bg-white/20">
+                  <span class="font-medium mr-4">Konsultasi WhatsApp</span>
+                  <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+
+              <!-- Right Links -->
+              <div class="lg:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-8 text-text-dark">
+                
+                <div>
+                  <h4 class="font-bold text-base mb-4 uppercase tracking-widest text-text-dark/70">Kantor Cabang</h4>
+                  <div class="flex flex-col gap-4 text-sm leading-relaxed">
+                    <p><strong>Surabaya (HO):</strong> Komplek Pergudangan Indoserena Blok C1, Tambaksawah, Waru 61256</p>
+                    <p><strong>Yogyakarta:</strong> Jl. Nitikan Baru No. 9, Umbulharjo 55161</p>
+                    <p><strong>Malang:</strong> Jl. Taman Sulfat XX No. 2-4, Blimbing 65126</p>
+                  </div>
+                </div>
+
+                <div>
+                  <h4 class="font-bold text-base mb-4 uppercase tracking-widest text-text-dark/70">Kantor Cabang</h4>
+                  <div class="flex flex-col gap-4 text-sm leading-relaxed">
+                    <p><strong>Denpasar:</strong> Jl. Cargo Permai No. 163, Ubung Kaja 80116</p>
+                    <p><strong>Banjarmasin:</strong> Pergudangan BIZPARK No. A1-09 70117</p>
+                    <p><strong>Hotline:</strong> 0821-4312-3173 / c.care@wujudunggul.com</p>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="w-full h-px bg-text-dark/20"></div>
+
+            <!-- Logo -->
+            <div class="flex flex-col lg:flex-row justify-between items-end gap-12">
+              <div class="w-full lg:w-3/4 flex flex-col gap-4 text-text-dark">
+                <h2 class="font-display font-bold text-6xl md:text-[100px] leading-none tracking-tighter uppercase">Wujud Unggul.</h2>
+                <span class="font-medium tracking-widest uppercase text-sm pl-2">Authorized Epson &amp; Roland Distributor</span>
+              </div>
+
+              <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 rounded-full border border-text-dark flex items-center justify-center text-text-dark hover:bg-text-dark hover:text-white transition-colors">FB</a>
+                <a href="#" class="w-10 h-10 rounded-full border border-text-dark flex items-center justify-center text-text-dark hover:bg-text-dark hover:text-white transition-colors">IG</a>
+                <a href="#" class="w-10 h-10 rounded-full border border-text-dark flex items-center justify-center text-text-dark hover:bg-text-dark hover:text-white transition-colors">YT</a>
+              </div>
+            </div>
+
+          </div>
+        </footer>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Accordion Logic
+      const accordions = document.querySelectorAll('[data-accordion]');
+      
+      accordions.forEach(acc => {
+        const btn = acc.querySelector('[data-accordion-btn]');
+        const content = acc.querySelector('[data-accordion-content]');
+        const iconV = acc.querySelector('[data-accordion-icon-v]');
+        
+        btn.addEventListener('click', () => {
+          const isOpen = content.style.maxHeight;
+          
+          accordions.forEach(otherAcc => {
+            const otherContent = otherAcc.querySelector('[data-accordion-content]');
+            const otherIconV = otherAcc.querySelector('[data-accordion-icon-v]');
+            if (otherContent !== content) {
+              otherContent.style.maxHeight = null;
+              otherIconV.style.transform = 'rotate(0deg)';
+            }
+          });
+          
+          if (isOpen) {
+            content.style.maxHeight = null;
+            iconV.style.transform = 'rotate(0deg)';
+          } else {
+            content.style.maxHeight = content.scrollHeight + "px";
+            iconV.style.transform = 'rotate(90deg)';
+          }
+        });
+      });
+
+      // Reveal Animations Logic
+      const observerOptions = {
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('[data-reveal]').forEach(el => {
+        const type = el.dataset.reveal || 'up';
+        el.classList.add('reveal', `reveal-${type}`);
+        revealObserver.observe(el);
+      });
+
+      // Header scroll transition
+      const header = document.getElementById('main-header');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          header.classList.add('py-4');
+          header.classList.remove('py-6');
+        } else {
+          header.classList.add('py-6');
+          header.classList.remove('py-4');
+        }
+      });
+    });
+  </script>
+
+</body></html>
